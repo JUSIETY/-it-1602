@@ -1,0 +1,603 @@
+{
+    "neuron_count": 100000,
+    "region_count": 66,
+    "coordinate_unit": "mm",
+    "seed": 42,
+    "cortex_thickness_mm": 2.5,
+    "regions": [
+        {
+            "region_id": 0,
+            "name": "Angular gyrus.l",
+            "type": "cortex",
+            "neuron_count": 3323,
+            "volume_mm3": 9889.907608569432,
+            "global_id_start": 0,
+            "global_id_end": 3322
+        },
+        {
+            "region_id": 1,
+            "name": "Angular gyrus.r",
+            "type": "cortex",
+            "neuron_count": 3323,
+            "volume_mm3": 9889.907193880637,
+            "global_id_start": 3323,
+            "global_id_end": 6645
+        },
+        {
+            "region_id": 2,
+            "name": "Caudate nucleus.l",
+            "type": "volume",
+            "neuron_count": 2259,
+            "volume_mm3": 6720.9340576442355,
+            "global_id_start": 6646,
+            "global_id_end": 8904
+        },
+        {
+            "region_id": 3,
+            "name": "Caudate nucleus.r",
+            "type": "volume",
+            "neuron_count": 2259,
+            "volume_mm3": 6720.933791974224,
+            "global_id_start": 8905,
+            "global_id_end": 11163
+        },
+        {
+            "region_id": 4,
+            "name": "Cingulate gyrus (Posteroventral part*).l",
+            "type": "cortex",
+            "neuron_count": 396,
+            "volume_mm3": 1179.6855921755182,
+            "global_id_start": 11164,
+            "global_id_end": 11559
+        },
+        {
+            "region_id": 5,
+            "name": "Cingulate gyrus (Posteroventral part*).r",
+            "type": "cortex",
+            "neuron_count": 396,
+            "volume_mm3": 1179.685605129786,
+            "global_id_start": 11560,
+            "global_id_end": 11955
+        },
+        {
+            "region_id": 6,
+            "name": "Folium of vermis",
+            "type": "volume",
+            "neuron_count": 185,
+            "volume_mm3": 551.4365904522042,
+            "global_id_start": 11956,
+            "global_id_end": 12140
+        },
+        {
+            "region_id": 7,
+            "name": "Globus pallidus.l",
+            "type": "volume",
+            "neuron_count": 777,
+            "volume_mm3": 2311.646396932908,
+            "global_id_start": 12141,
+            "global_id_end": 12917
+        },
+        {
+            "region_id": 8,
+            "name": "Globus pallidus.r",
+            "type": "volume",
+            "neuron_count": 777,
+            "volume_mm3": 2311.6466541059017,
+            "global_id_start": 12918,
+            "global_id_end": 13694
+        },
+        {
+            "region_id": 9,
+            "name": "Hippocampus.l",
+            "type": "volume",
+            "neuron_count": 662,
+            "volume_mm3": 1971.16633972619,
+            "global_id_start": 13695,
+            "global_id_end": 14356
+        },
+        {
+            "region_id": 10,
+            "name": "Hippocampus.r",
+            "type": "volume",
+            "neuron_count": 662,
+            "volume_mm3": 1971.1669763013679,
+            "global_id_start": 14357,
+            "global_id_end": 15018
+        },
+        {
+            "region_id": 11,
+            "name": "Inferior colliculus.l",
+            "type": "volume",
+            "neuron_count": 117,
+            "volume_mm3": 346.8852352386274,
+            "global_id_start": 15019,
+            "global_id_end": 15135
+        },
+        {
+            "region_id": 12,
+            "name": "Inferior colliculus.r",
+            "type": "volume",
+            "neuron_count": 117,
+            "volume_mm3": 346.8852257587416,
+            "global_id_start": 15136,
+            "global_id_end": 15252
+        },
+        {
+            "region_id": 13,
+            "name": "Lateral geniculate body.l",
+            "type": "volume",
+            "neuron_count": 59,
+            "volume_mm3": 175.0703961786365,
+            "global_id_start": 15253,
+            "global_id_end": 15311
+        },
+        {
+            "region_id": 14,
+            "name": "Lateral geniculate body.r",
+            "type": "volume",
+            "neuron_count": 59,
+            "volume_mm3": 175.0704038429634,
+            "global_id_start": 15312,
+            "global_id_end": 15370
+        },
+        {
+            "region_id": 15,
+            "name": "Lateral occipital gyrus (Middle occipital gyrus*).l",
+            "type": "cortex",
+            "neuron_count": 1684,
+            "volume_mm3": 5011.4164284045355,
+            "global_id_start": 15371,
+            "global_id_end": 17054
+        },
+        {
+            "region_id": 16,
+            "name": "Lateral occipital gyrus (Middle occipital gyrus*).r",
+            "type": "cortex",
+            "neuron_count": 1684,
+            "volume_mm3": 5011.416419107597,
+            "global_id_start": 17055,
+            "global_id_end": 18738
+        },
+        {
+            "region_id": 17,
+            "name": "Lateral occipitotemporal gyrus.l",
+            "type": "cortex",
+            "neuron_count": 2028,
+            "volume_mm3": 6035.790490760606,
+            "global_id_start": 18739,
+            "global_id_end": 20766
+        },
+        {
+            "region_id": 18,
+            "name": "Lateral occipitotemporal gyrus.r",
+            "type": "cortex",
+            "neuron_count": 2028,
+            "volume_mm3": 6035.792925892353,
+            "global_id_start": 20767,
+            "global_id_end": 22794
+        },
+        {
+            "region_id": 19,
+            "name": "Lingual gyrus.l",
+            "type": "cortex",
+            "neuron_count": 2598,
+            "volume_mm3": 7730.065977309816,
+            "global_id_start": 22795,
+            "global_id_end": 25392
+        },
+        {
+            "region_id": 20,
+            "name": "Lingual gyrus.r",
+            "type": "cortex",
+            "neuron_count": 2598,
+            "volume_mm3": 7730.065563202399,
+            "global_id_start": 25393,
+            "global_id_end": 27990
+        },
+        {
+            "region_id": 21,
+            "name": "Lingula of cerebellum",
+            "type": "volume",
+            "neuron_count": 111,
+            "volume_mm3": 330.4704366592228,
+            "global_id_start": 27991,
+            "global_id_end": 28101
+        },
+        {
+            "region_id": 22,
+            "name": "Medial geniculate body.l",
+            "type": "volume",
+            "neuron_count": 38,
+            "volume_mm3": 113.13058180601162,
+            "global_id_start": 28102,
+            "global_id_end": 28139
+        },
+        {
+            "region_id": 23,
+            "name": "Medial geniculate body.r",
+            "type": "volume",
+            "neuron_count": 38,
+            "volume_mm3": 113.13056487587727,
+            "global_id_start": 28140,
+            "global_id_end": 28177
+        },
+        {
+            "region_id": 24,
+            "name": "Medulla oblongata.l",
+            "type": "volume",
+            "neuron_count": 1619,
+            "volume_mm3": 4818.278645187199,
+            "global_id_start": 28178,
+            "global_id_end": 29796
+        },
+        {
+            "region_id": 25,
+            "name": "Medulla oblongata.r",
+            "type": "volume",
+            "neuron_count": 1619,
+            "volume_mm3": 4818.279477216099,
+            "global_id_start": 29797,
+            "global_id_end": 31415
+        },
+        {
+            "region_id": 26,
+            "name": "Middle frontal gyrus.l",
+            "type": "cortex",
+            "neuron_count": 4755,
+            "volume_mm3": 14148.746376102437,
+            "global_id_start": 31416,
+            "global_id_end": 36170
+        },
+        {
+            "region_id": 27,
+            "name": "Middle frontal gyrus.r",
+            "type": "cortex",
+            "neuron_count": 4755,
+            "volume_mm3": 14148.744806320536,
+            "global_id_start": 36171,
+            "global_id_end": 40925
+        },
+        {
+            "region_id": 28,
+            "name": "Middle temporal gyrus.l",
+            "type": "cortex",
+            "neuron_count": 2824,
+            "volume_mm3": 8402.379021855511,
+            "global_id_start": 40926,
+            "global_id_end": 43749
+        },
+        {
+            "region_id": 29,
+            "name": "Middle temporal gyrus.r",
+            "type": "cortex",
+            "neuron_count": 2824,
+            "volume_mm3": 8402.38089249129,
+            "global_id_start": 43750,
+            "global_id_end": 46573
+        },
+        {
+            "region_id": 30,
+            "name": "Nodule of vermis",
+            "type": "volume",
+            "neuron_count": 143,
+            "volume_mm3": 424.22833002184285,
+            "global_id_start": 46574,
+            "global_id_end": 46716
+        },
+        {
+            "region_id": 31,
+            "name": "Opercular part of inferior frontal gyrus.l",
+            "type": "cortex",
+            "neuron_count": 1295,
+            "volume_mm3": 3853.8651510706227,
+            "global_id_start": 46717,
+            "global_id_end": 48011
+        },
+        {
+            "region_id": 32,
+            "name": "Opercular part of inferior frontal gyrus.r",
+            "type": "cortex",
+            "neuron_count": 1295,
+            "volume_mm3": 3853.865906614408,
+            "global_id_start": 48012,
+            "global_id_end": 49306
+        },
+        {
+            "region_id": 33,
+            "name": "Orbital gyri.l",
+            "type": "cortex",
+            "neuron_count": 2876,
+            "volume_mm3": 8558.473410059732,
+            "global_id_start": 49307,
+            "global_id_end": 52182
+        },
+        {
+            "region_id": 34,
+            "name": "Orbital gyri.r",
+            "type": "cortex",
+            "neuron_count": 2876,
+            "volume_mm3": 8558.471536339297,
+            "global_id_start": 52183,
+            "global_id_end": 55058
+        },
+        {
+            "region_id": 35,
+            "name": "Orbital part of  inferior frontal gyrus.l",
+            "type": "cortex",
+            "neuron_count": 237,
+            "volume_mm3": 704.0394609229489,
+            "global_id_start": 55059,
+            "global_id_end": 55295
+        },
+        {
+            "region_id": 36,
+            "name": "Orbital part of  inferior frontal gyrus.r",
+            "type": "cortex",
+            "neuron_count": 237,
+            "volume_mm3": 704.0385326002205,
+            "global_id_start": 55296,
+            "global_id_end": 55532
+        },
+        {
+            "region_id": 37,
+            "name": "Putamen.l",
+            "type": "volume",
+            "neuron_count": 1802,
+            "volume_mm3": 5361.516845342517,
+            "global_id_start": 55533,
+            "global_id_end": 57334
+        },
+        {
+            "region_id": 38,
+            "name": "Putamen.r",
+            "type": "volume",
+            "neuron_count": 1802,
+            "volume_mm3": 5361.516518484351,
+            "global_id_start": 57335,
+            "global_id_end": 59136
+        },
+        {
+            "region_id": 39,
+            "name": "Pyramid of medulla oblongata.l",
+            "type": "volume",
+            "neuron_count": 129,
+            "volume_mm3": 384.47484572514713,
+            "global_id_start": 59137,
+            "global_id_end": 59265
+        },
+        {
+            "region_id": 40,
+            "name": "Pyramid of medulla oblongata.r",
+            "type": "volume",
+            "neuron_count": 129,
+            "volume_mm3": 384.47476311972804,
+            "global_id_start": 59266,
+            "global_id_end": 59394
+        },
+        {
+            "region_id": 41,
+            "name": "Pyramis of vermis",
+            "type": "volume",
+            "neuron_count": 415,
+            "volume_mm3": 1236.0329199867524,
+            "global_id_start": 59395,
+            "global_id_end": 59809
+        },
+        {
+            "region_id": 42,
+            "name": "Red nucleus.l",
+            "type": "volume",
+            "neuron_count": 78,
+            "volume_mm3": 232.00096877028528,
+            "global_id_start": 59810,
+            "global_id_end": 59887
+        },
+        {
+            "region_id": 43,
+            "name": "Red nucleus.r",
+            "type": "volume",
+            "neuron_count": 78,
+            "volume_mm3": 232.00097630261334,
+            "global_id_start": 59888,
+            "global_id_end": 59965
+        },
+        {
+            "region_id": 44,
+            "name": "Straight gyrus (Gyrus rectus).l",
+            "type": "cortex",
+            "neuron_count": 1196,
+            "volume_mm3": 3559.9068442861762,
+            "global_id_start": 59966,
+            "global_id_end": 61161
+        },
+        {
+            "region_id": 45,
+            "name": "Straight gyrus (Gyrus rectus).r",
+            "type": "cortex",
+            "neuron_count": 1196,
+            "volume_mm3": 3559.9082435296846,
+            "global_id_start": 61162,
+            "global_id_end": 62357
+        },
+        {
+            "region_id": 46,
+            "name": "Superior colliculus.l",
+            "type": "volume",
+            "neuron_count": 105,
+            "volume_mm3": 312.6340596205964,
+            "global_id_start": 62358,
+            "global_id_end": 62462
+        },
+        {
+            "region_id": 47,
+            "name": "Superior colliculus.r",
+            "type": "volume",
+            "neuron_count": 105,
+            "volume_mm3": 312.6341924519946,
+            "global_id_start": 62463,
+            "global_id_end": 62567
+        },
+        {
+            "region_id": 48,
+            "name": "Superior frontal gyrus.l",
+            "type": "cortex",
+            "neuron_count": 8698,
+            "volume_mm3": 25884.197121821373,
+            "global_id_start": 62568,
+            "global_id_end": 71265
+        },
+        {
+            "region_id": 49,
+            "name": "Superior frontal gyrus.r",
+            "type": "cortex",
+            "neuron_count": 8698,
+            "volume_mm3": 25884.200710942736,
+            "global_id_start": 71266,
+            "global_id_end": 79963
+        },
+        {
+            "region_id": 50,
+            "name": "Superior occipital gyri.l",
+            "type": "cortex",
+            "neuron_count": 1058,
+            "volume_mm3": 3149.407650135362,
+            "global_id_start": 79964,
+            "global_id_end": 81021
+        },
+        {
+            "region_id": 51,
+            "name": "Superior occipital gyri.r",
+            "type": "cortex",
+            "neuron_count": 1058,
+            "volume_mm3": 3149.4067687527827,
+            "global_id_start": 81022,
+            "global_id_end": 82079
+        },
+        {
+            "region_id": 52,
+            "name": "Superior temporal gyrus (Lateral part).l",
+            "type": "cortex",
+            "neuron_count": 2267,
+            "volume_mm3": 6745.938225706063,
+            "global_id_start": 82080,
+            "global_id_end": 84346
+        },
+        {
+            "region_id": 53,
+            "name": "Superior temporal gyrus (Lateral part).r",
+            "type": "cortex",
+            "neuron_count": 2267,
+            "volume_mm3": 6745.939401807457,
+            "global_id_start": 84347,
+            "global_id_end": 86613
+        },
+        {
+            "region_id": 54,
+            "name": "Tentorium cerebelli.l",
+            "type": "volume",
+            "neuron_count": 1247,
+            "volume_mm3": 3711.7582891100587,
+            "global_id_start": 86614,
+            "global_id_end": 87860
+        },
+        {
+            "region_id": 55,
+            "name": "Tentorium cerebelli.r",
+            "type": "volume",
+            "neuron_count": 1247,
+            "volume_mm3": 3711.759237086957,
+            "global_id_start": 87861,
+            "global_id_end": 89107
+        },
+        {
+            "region_id": 56,
+            "name": "Thalamus.l",
+            "type": "volume",
+            "neuron_count": 2654,
+            "volume_mm3": 7897.106570934874,
+            "global_id_start": 89108,
+            "global_id_end": 91761
+        },
+        {
+            "region_id": 57,
+            "name": "Thalamus.r",
+            "type": "volume",
+            "neuron_count": 2654,
+            "volume_mm3": 7897.108536600355,
+            "global_id_start": 91762,
+            "global_id_end": 94415
+        },
+        {
+            "region_id": 58,
+            "name": "Tonsil of cerebellum.l",
+            "type": "volume",
+            "neuron_count": 1124,
+            "volume_mm3": 3345.307939550188,
+            "global_id_start": 94416,
+            "global_id_end": 95539
+        },
+        {
+            "region_id": 59,
+            "name": "Tonsil of cerebellum.r",
+            "type": "volume",
+            "neuron_count": 1124,
+            "volume_mm3": 3345.307961586532,
+            "global_id_start": 95540,
+            "global_id_end": 96663
+        },
+        {
+            "region_id": 60,
+            "name": "Transverse temporal gyri.l",
+            "type": "cortex",
+            "neuron_count": 326,
+            "volume_mm3": 969.6885712816375,
+            "global_id_start": 96664,
+            "global_id_end": 96989
+        },
+        {
+            "region_id": 61,
+            "name": "Transverse temporal gyri.r",
+            "type": "cortex",
+            "neuron_count": 326,
+            "volume_mm3": 969.6886635445237,
+            "global_id_start": 96990,
+            "global_id_end": 97315
+        },
+        {
+            "region_id": 62,
+            "name": "Triangular part of inferior frontal gyrus.l",
+            "type": "cortex",
+            "neuron_count": 880,
+            "volume_mm3": 2618.5251943360204,
+            "global_id_start": 97316,
+            "global_id_end": 98195
+        },
+        {
+            "region_id": 63,
+            "name": "Triangular part of inferior frontal gyrus.r",
+            "type": "cortex",
+            "neuron_count": 880,
+            "volume_mm3": 2618.525678524077,
+            "global_id_start": 98196,
+            "global_id_end": 99075
+        },
+        {
+            "region_id": 64,
+            "name": "Tuber of vermis",
+            "type": "volume",
+            "neuron_count": 530,
+            "volume_mm3": 1577.0133659355765,
+            "global_id_start": 99076,
+            "global_id_end": 99605
+        },
+        {
+            "region_id": 65,
+            "name": "Uvula of vermis",
+            "type": "volume",
+            "neuron_count": 394,
+            "volume_mm3": 1173.9676826643322,
+            "global_id_start": 99606,
+            "global_id_end": 99999
+        }
+    ]
+}
